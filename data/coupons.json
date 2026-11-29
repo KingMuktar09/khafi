@@ -1,0 +1,32 @@
+{
+  "coupons": [
+    {
+      "id": "cpn_test10",
+      "code": "TEST10",
+      "kind": "percent",
+      "value": 10,
+      "bookIds": [],
+      "maxUses": 100,
+      "maxUsesPerBuyer": 5,
+      "enabled": true,
+      "uses": 0,
+      "test": true,
+      "createdAt": "2026-11-29T00:00:00.000Z",
+      "updatedAt": "2026-11-29T00:00:00.000Z"
+    },
+    {
+      "id": "cpn_testflat20",
+      "code": "TESTFLAT20",
+      "kind": "flat",
+      "value": 2000,
+      "bookIds": [],
+      "maxUses": 100,
+      "maxUsesPerBuyer": 5,
+      "enabled": true,
+      "uses": 0,
+      "test": true,
+      "createdAt": "2026-11-29T00:00:00.000Z",
+      "updatedAt": "2026-11-29T00:00:00.000Z"
+    }
+  ]
+}
